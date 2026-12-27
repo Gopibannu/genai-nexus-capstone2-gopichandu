@@ -4,7 +4,7 @@ An MCP-based AI incident response assistant for Veldra's platform engineering te
 
 ## Demo Video
 
-- [Demo Video](ADD_YOUR_UNLISTED_YOUTUBE_OR_DRIVE_LINK_HERE)
+- [Demo Video](https://drive.google.com/file/d/1H8w2OkcufonlGXzilsAzmtmFnF6hTiN_/view?usp=sharing)
 
 ## Architecture
 
