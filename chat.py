@@ -33,6 +33,8 @@ def main() -> None:
         reply = respond(session_id, args.user, message)
         print(f"\nAgent> {reply}\n")
 
+    print(f"Trace saved to: traces/{session_id}.json")
+
 
 if __name__ == "__main__":
     main()
