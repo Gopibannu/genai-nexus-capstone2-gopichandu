@@ -62,6 +62,10 @@ engineer -> agent/core.py (MCP client) <-- stdio --> server/ (MCP server) -> dat
   ```bash
   python eval/evaluate.py
   ```
+- **Run unit and MCP integration tests**:
+  ```bash
+  python -m unittest discover -s tests -v
+  ```
 
 ## Scores
 
