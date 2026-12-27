@@ -8,6 +8,8 @@ An MCP-based AI incident response assistant for Veldra's platform engineering te
 
 ## Architecture
 
+![Incident Response Agent Architecture](Incident%20Response%20Agent%20architecture.png)
+
 ```
 engineer -> agent/core.py (MCP client) <-- stdio --> server/ (MCP server) -> data/backend.py -> data/ops.db
 ```
